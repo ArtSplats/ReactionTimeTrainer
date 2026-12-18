@@ -17,14 +17,15 @@ public class ReactionGame {
 	
 	public void startGame(Scanner scanner) {
 		int roundnum = 1;
+		GameStats stats = new GameStats();
 		System.out.println("Training is now in session!");
 		System.out.println("Total Rounds: " + getTotalRounds());
 		/*
 		 * Causes a delay when starting the game to create a representation
 		 * of accuracy simulation
 		 */
-		while(roundnum <= 5) {
-			System.out.println("Round " + roundnum + " of 5");
+		while(roundnum <= totalRounds) {
+			System.out.println("Round " + roundnum + " of " + totalRounds);
 			System.out.println("Get ready...");
 			int delay = random.nextInt(3001) + 2000;
 			
@@ -52,15 +53,29 @@ public class ReactionGame {
 			//Compare the letters and execute the following statements
 			if(userInput.equalsIgnoreCase(String.valueOf(targetLetter))) {
 				System.out.println("Correct!");
+				stats.recordCorrect();
 			}
 			else {
 				System.out.println("Incorrect!");
 				System.out.println("The correct letter was " + targetLetter);
+				stats.recordIncorrect();
 			}
 			//Display the response time
 			System.out.println("Response time: " + responseTime + " ms");
 			roundnum++;
 		}
+		
+		//End results
+		System.out.println("\n");
+		System.out.println("========== SESSION RESULTS ==========");
+		System.out.println("\n");
+		System.out.println("Total Rounds: " + stats.getTotalResponses());
+		System.out.println("Correct Responses: " + stats.getCorrectResp());
+		System.out.println("Incorrect Responses: " + stats.getIncorrectResp());
+		System.out.printf("Accuracy: %.2f%%%n", stats.calculateAccuracy());
+		System.out.println("\n");
+		System.out.println("======================================");
+		System.out.println("\n");
 	}
 	
 	public char generateLetter() {
