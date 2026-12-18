@@ -17,4 +17,24 @@ public class GameStats {
 		return incorrectResp;
 	}
 	
+	public void recordCorrect() {
+		correctResp++;
+	}
+	
+	public void recordIncorrect() {
+		incorrectResp++;
+	}
+	
+	public int getTotalResponses() {
+		return correctResp + incorrectResp;
+	}
+	public double calculateAccuracy() {
+		int total = getTotalResponses();
+		
+		if (total == 0) {
+			return 0.0;
+		}
+		
+		return ((double) correctResp / total) * 100;
+	}
 }
