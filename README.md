@@ -1,4 +1,4 @@
-\# Reaction Time and Accuracy Trainer
+# Reaction Time and Accuracy Trainer
 
 
 
@@ -8,53 +8,53 @@ keyboard response time and accuracy.
 
 
 
-\## Planned Features
+## Planned Features
 
 
 
-\- Randomly generated letter challenges
+- Randomly generated letter challenges
 
-\- Response-time measurement
+- Response-time measurement
 
-\- Accuracy tracking
+- Accuracy tracking
 
-\- Training session statistics
+- Training session statistics
 
-\- Saving and loading previous results
-
-
-
-\## Technologies
+- Saving and loading previous results
 
 
 
-\- Java
-
-\- Eclipse IDE
-
-\- Git
-
-\- GitHub
+## Technologies
 
 
 
-\## Learning Objectives
+- Java
+
+- Eclipse IDE
+
+- Git
+
+- GitHub
 
 
 
-\- Object-oriented programming
-
-\- Data collection and analysis
-
-\- File handling
-
-\- Exception handling
-
-\- Version control
+## Learning Objectives
 
 
 
-\## Project Status
+- Object-oriented programming
+
+- Data collection and analysis
+
+- File handling
+
+- Exception handling
+
+- Version control
+
+
+
+## Project Status
 
 
 
