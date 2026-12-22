@@ -50,6 +50,8 @@ public class ReactionGame {
 			
 			long responseTime = (endTime - startTime) / 1000000;
 			
+			stats.recordResponseTime(responseTime);
+			
 			//Compare the letters and execute the following statements
 			if(userInput.equalsIgnoreCase(String.valueOf(targetLetter))) {
 				System.out.println("Correct!");
@@ -68,13 +70,18 @@ public class ReactionGame {
 		//End results
 		System.out.println("\n");
 		System.out.println("========== SESSION RESULTS ==========");
-		System.out.println("\n");
 		System.out.println("Total Rounds: " + stats.getTotalResponses());
 		System.out.println("Correct Responses: " + stats.getCorrectResp());
 		System.out.println("Incorrect Responses: " + stats.getIncorrectResp());
 		System.out.printf("Accuracy: %.2f%%%n", stats.calculateAccuracy());
-		System.out.println("\n");
 		System.out.println("======================================");
+		System.out.println("\n");
+		System.out.println("======== RESPONSE TIMES ==========");
+		stats.displayResponseTimes();
+		System.out.printf("Average response time: %.2f ms%n", stats.calculateAverageResponseTime());
+		System.out.println("Fastest response time: " + stats.getFastestTesponseTime() + " ms");
+		System.out.println("Slowest response time: " + stats.getSlowestResponseTime() + " ms");
+		System.out.println("==================================");
 		System.out.println("\n");
 	}
 	
