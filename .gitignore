@@ -11,3 +11,6 @@ Thumbs.db
 
 # Log files
 *.log
+
+# Generated training results
+training_results.txt
