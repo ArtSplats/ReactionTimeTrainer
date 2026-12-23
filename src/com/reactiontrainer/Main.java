@@ -7,6 +7,8 @@ public class Main {
 		Scanner scan = new Scanner(System.in);
 		boolean running = true;
 		
+		ResultsManager resultsManager = new ResultsManager();
+		
 		while(running) {
 			//Display the main menu
 			displayMenu();
@@ -22,7 +24,7 @@ public class Main {
 					break;
 				
 				case 2:
-					System.out.println("No previous results.");
+					resultsManager.viewResults();
 					break;
 				
 				case 3:

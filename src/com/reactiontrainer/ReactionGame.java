@@ -5,6 +5,7 @@ public class ReactionGame {
 	
 	private int totalRounds;
 	private Random random = new Random();
+	private ResultsManager resultsManager = new ResultsManager();
 	
 	//Create the total rounds and gets it
 	public ReactionGame() {
@@ -83,6 +84,8 @@ public class ReactionGame {
 		System.out.println("Slowest response time: " + stats.getSlowestResponseTime() + " ms");
 		System.out.println("==================================");
 		System.out.println("\n");
+		//Save the results
+		resultsManager.saveResults(stats);
 	}
 	
 	public char generateLetter() {
