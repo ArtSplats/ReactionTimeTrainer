@@ -8,7 +8,7 @@ keyboard response time and accuracy.
 
 
 
-## Planned Features
+## Features
 
 
 
