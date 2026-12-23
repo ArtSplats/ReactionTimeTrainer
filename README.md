@@ -1,3 +1,22 @@
+# Installation and Usage
+
+Must have:
+- Java 21 or newer
+- Windows, macOS, or Linux
+- A terminal or command prompt
+
+1. Navigate to the Releases section of the repository
+2. Download ReactionTimeTraining.jar
+3. Open a terminal in Downloads directory
+    - Click your files
+    - Go to downloads and right-click it
+    - Locate where it says "Open a terminal"
+4. Run the command:
+
+```bash
+java -jar ReactionTimeTrainer.jar
+```
+
 # Reaction Time and Accuracy Trainer
 
 A console-based Java application that measures
@@ -109,11 +128,41 @@ on a java application.
 
 ## Application Screenshots
 
+### Main Menu
+
 <img width="605" height="430" alt="Screenshot 2026-12-23 115542" src="https://github.com/user-attachments/assets/e1cb9a76-f1c5-4bad-94a2-04547f5adcb0" />
 
 
-## Project Status
+### Training Session
+
+<img width="402" height="287" alt="Screenshot 2026-12-23 115721" src="https://github.com/user-attachments/assets/ef675fff-ada1-4f09-ba2c-dcce862cbe09" />
 
 
-Project is currently finished
+### Session Results
 
+<img width="512" height="527" alt="image" src="https://github.com/user-attachments/assets/d3b89d5b-8987-40c7-a3cb-e6e96b02d482" />
+
+
+### Training History
+
+<img width="495" height="255" alt="Screenshot 2026-12-23 115909" src="https://github.com/user-attachments/assets/2d0b1708-88f9-4896-aebb-51a021085e84" />
+
+
+## Known Limitations
+
+- The application uses a console-based interface
+
+- Training history is stored in a local text file
+
+- This application is made for educational purposes
+
+
+## Future Implementations
+
+- Configurable training difficulty
+
+- Improved response-time measurement
+
+- Graphical user interface
+
+- Additional training types
