@@ -57,6 +57,5 @@ keyboard response time and accuracy.
 ## Project Status
 
 
-
-Currently under development.
+Project is currently finished
 
